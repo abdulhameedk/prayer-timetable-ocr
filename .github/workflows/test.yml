@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   parser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04 # Retain runner support for Python 3.9
     strategy:
       matrix:
         python-version: ['3.9', '3.11', '3.13']
